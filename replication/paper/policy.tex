@@ -1,0 +1,58 @@
+\section{Can the parties agree on a reset?}
+
+One way to avoid competing histories is to commit in advance to exactly one fallback and all its precision rules. An instrument that permits a choice of substitutes might instead seek an eventual return to a target computed from the original base. A common target need not produce a common payment. Conversely, a common payment can be feasible even when that target is out of reach.
+
+\subsection{Two different promises}
+
+Suppose finitely many possible histories \(i\) permit every payment code between \(A_i\) and \(B_i\), inclusive, on the same lattice. Use integer units of that lattice. If the instrument allows any factor in \([L_i,U_i]\) on a carry \(p_i\) and then rounds, use the rounded endpoints of the product interval. Continuity before rounding guarantees no skipped codes. If the bounds govern the \emph{amount paid}, take the ceiling of the lower product and the floor of the upper. At a prior payment of \$100.19, a 3\% increase gives \$103.1957. A hard payment cap permits \$103.19, while a factor cap followed by nearest cents permits \$103.20. Requiring exactly 103\% and also whole cents here leaves no feasible payment. Check for empty sets before proceeding.
+
+For nonempty intervals let \(A=\max_i A_i\), \(B=\min_i B_i\), and let \(T\) be a fixed target in payment codes. Denote the closest amount to \(T\) in interval \(i\) by \(o_i\). A drafter can require the payment on each path to come within \(d\) codes of its own smallest achievable absolute miss. For nonnegative tolerance take the integer part in payment units. Define
+\begin{equation}
+A_i(d)=\max(A_i,o_i-d),\qquad B_i(d)=\min(B_i,o_i+d).\label{adjusted}
+\end{equation}
+
+\begin{proposition}\label{reset}
+A common payment is feasible exactly when \(A\le B\). The least achievable spread and the least achievable maximum absolute miss of \(T\), allowing separate choices, are respectively
+\[
+(A-B)_+\quad\text{and}\quad\max\{0,A-T,T-B\}.
+\]
+Under the individual tolerance \(d\), the sharp minimum spread is
+\begin{equation}
+\left(\max_i A_i(d)-\min_i B_i(d)\right)_+.\label{gap}
+\end{equation}
+When \(A\le B\), the closest common payment \(C\) is the projection of \(T\) onto \([A,B]\). The least tolerance permitting agreement is \(\max_i |C-o_i|\).
+\end{proposition}
+\begin{proof}
+The intersection criterion follows from the interval bounds. When \(A>B\) every assignment spans at least \(A-B\). Project \(A\) onto each interval to attain that spread. Otherwise choose any common point. Projecting \(T\) onto each interval independently minimizes every individual miss and gives the stated maximum.
+
+For any feasible \(y\) in history \(i\), \(o_i\) lies between \(T\) and \(y\). The additional miss \(|y-T|-|o_i-T|\) therefore equals \(|y-o_i|\). This gives exactly (\ref{adjusted}), so the same spread proof gives (\ref{gap}). Among common choices, taking \(C\) minimizes the distance to \(T\), hence every additional miss at once.
+\end{proof}
+
+The argument also holds for closed real intervals and real tolerances without discretization. It fails for intervals with holes. With starting amounts of 100 and 101, a menu of only zero or two percent gives whole-dollar sets \(\{100,102\}\) and \(\{101,103\}\). The extreme bounds overlap, but no payment is shared. The replication compares the interval rule to exhaustive assignment in 33,600 small problems with two or three histories, including singletons and disjoint intervals.
+
+\subsection{An illustrative national-index clause}
+
+Consider prospective terms for parties entitled to set a new rule. The example prioritizes the closest lawful payment on the realized history. It does not amend the San Francisco rule or assume that a party to an existing instrument can revise it unilaterally.
+
+\begin{quote}
+Use the October US city average all-items CPI-U, unadjusted, series CUUR0000SA0, available at noon Eastern time on December 1. If that level is absent, use the latest earlier monthly level then published. Record the month, series and value. Later publication does not change the adjustment.
+
+Start with the October 2024 base index of 315.664 and \$1,000 as both base and previous payment. At each adjustment multiply the base payment by the reference level divided by the base index. Round this target to cents, half cents up. Pay the closest cent amount between the previous payment and 103\% of it, rounding the upper bound down to cents. When October is timely and the target can be paid, make that October and payment the new base. Otherwise retain the existing base.
+\end{quote}
+
+The clause assumes a continuing series on a common scale and at least one earlier observation. It requires separate conversion or succession terms for rebasing of the index or permanent cessation. A second omission uses the latest earlier value at the new cutoff. In particular the October level, if released late, cannot displace a newer intervening observation.
+
+The December 2025 deadline selects September's 324.800. Compare a second version of the clause using Treasury's replacement of 325.604 for that missing observation. Both retain the original base. The first amounts are \$1,028.94 and the \$1,030 ceiling. October 2026's 337.511 now gives the same direct target of \$1,069.21, above both second ceilings (Figure~\ref{limits}).
+
+\begin{figure}[htbp]
+\centering
+\input{limits}
+\par\smallskip{\tstyle Permitted second payments. Black ticks mark the \$1,069.21 target.\par}
+\caption{A common payment remains possible below the target}\label{limits}
+\raggedright\notesize
+Alt text: Both payment ranges end below the target. The shared interval runs from \$1,030 to \$1,059.80. Selecting the upper end of each separate range leaves the Treasury path \$1.10 higher.
+\end{figure}
+
+The clause pays \$1,059.80 and \$1,060.90. Their respective shortfalls are \$9.41 and \$8.31. Yet the histories share 2,981 feasible cent amounts. A drafter who prioritizes agreement could specify both reference histories, require a calculation of their common range and select its closest point to the target. The drafter would also have to specify what to do if that range were empty and grant authority to use these counterfactual histories. With these two histories the closest common payment is \$1,059.80. The worst shortfall stays at \$9.41. To equalize, the Treasury path gives up \$1.10 relative to its own closest payment. With permission to sacrifice only 55 cents the smallest remaining gap is 55 cents. More generally (\ref{gap}) gives \(\max(110-d,0)\) cents here.
+
+At an index of 330 both paths could instead pay the \$1,045.42 target. At the observed 337.511 the original base survives under the clause. If the next timely October were 340, both could pay \$1,077.09 and then reset. Automatic rebasing at the capped payment would yield only \$1,067.62 on the September path. If the next level were 310, both floors would bind and the base would survive again. A later 340 would restore agreement. A drafting instruction to return to the index must say when the base itself moves.

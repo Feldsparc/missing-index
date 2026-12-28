@@ -1,0 +1,257 @@
+Federal documents Counter({'memo': 22, 'outside': 18, 'selector': 7, 'F': 5, 'prior': 1, 'proposal': 1})
+Screened federal document types Counter({'Rule': 18, 'Notice': 17, 'Proposed Rule': 1})
+eCFR Counter({'unresolved': 25, 'outside': 21, 'shared': 11, 'test': 3, 'supplement': 1})
+Statute screen 64 matches
+Documents Counter({'F': 12, 'B': 5}) actors 15
+Calendar gaps (5, 15) available-month lending (2, 12) envelope (2, 15)
+Contracts Counter({'2023': 419, '2024': 176, 'CUAD': 16}) candidates 292 {'oct': 6, 'latest': 24, 'average': 73, 'cap': 122, 'succession': 67, 'missing': 12}
+discovery prior 322 observed of 322
+{'fit65': 1, 'fit11': 322, 'fit32': 0, 'fit65wide': 2, 'fit11wide': 322}
+Common weight bounds 0.49995785924989466 0.5000372494971318
+Visible month count, fits annual and H2 Counter({('even', 6, 0, 0): 154, ('odd', 6, 0, 0): 124, ('monthly', 12, 1, 1): 42, ('odd', 6, 1, 0): 1, ('odd', 6, 0, 1): 1})
+discovery event 46 observed of 46
+{'fit65': 46, 'fit11': 0, 'fit32': 0, 'fit65wide': 46, 'fit11wide': 0}
+Common weight bounds 0.5453968253968254 0.5455324619670023
+Visible month count, fits annual and H2 Counter({('even', 5, 0, 0): 21, ('odd', 6, 0, 0): 18, ('monthly', 11, 1, 1): 6, ('even', 5, 1, 0): 1})
+Delta (tenths of point) Counter({0: 28, 1: 18})
+Tests Counter({('SA0', 'sixfive'): 40, ('SA0', 'monthly'): 6})
+replication prior 308 observed of 308
+{'fit65': 1, 'fit11': 308, 'fit32': 1, 'fit65wide': 2, 'fit11wide': 308}
+Common weight bounds 0.49994438883327774 0.5000486523304466
+Visible month count, fits annual and H2 Counter({('monthly', 12, 1, 1): 308})
+replication event 44 observed of 44
+{'fit65': 44, 'fit11': 0, 'fit32': 0, 'fit65wide': 44, 'fit11wide': 0}
+Common weight bounds 0.5453586497890295 0.5455578277664167
+Visible month count, fits annual and H2 Counter({('monthly', 11, 1, 1): 44})
+Delta (tenths of point) Counter({1: 26, 0: 18})
+Tests Counter({('SA0', 'monthly'): 44})
+components prior 464 observed of 483
+{'fit65': 2, 'fit11': 464, 'fit32': 0, 'fit65wide': 10, 'fit11wide': 464}
+Common weight bounds 0.49998858421425146 0.5000191578221388
+Visible month count, fits annual and H2 Counter({('monthly', 12, 1, 1): 201, ('even', 6, 0, 0): 131, ('odd', 6, 0, 0): 101, ('unknown', 6, 0, 0): 17, ('unknown', 5, 0, 0): 4, ('even', 5, 0, 0): 3, ('odd', 5, 0, 0): 2, ('unknown', 4, 0, 0): 1, ('monthly', 11, 0, 0): 1, ('monthly', 11, 0, 1): 1, ('unknown', 3, 0, 0): 1, ('even', 4, 0, 0): 1})
+components event 68 observed of 69
+{'fit65': 68, 'fit11': 0, 'fit32': 0, 'fit65wide': 68, 'fit11wide': 0}
+Common weight bounds 0.5454430219292686 0.5454900429519719
+Visible month count, fits annual and H2 Counter({('monthly', 11, 1, 1): 29, ('even', 5, 0, 0): 18, ('odd', 6, 0, 0): 15, ('unknown', 6, 0, 0): 3, ('unknown', 5, 0, 0): 2, ('even', 4, 0, 0): 1})
+Delta (tenths of point) Counter({1: 34, 0: 30, None: 3, 2: 2})
+Tests Counter({('SAH1', 'monthly'): 23, ('SAF1', 'sixfive'): 19, ('SAM', 'sixfive'): 15, ('SAM', 'unknown'): 5, ('SAF1', 'monthly'): 3, ('SAM', 'monthly'): 3, ('SAF1', 'missing'): 1})
+Informative 34 areas 19 Counter({'even': 19, 'odd': 15})
+Weight bounds 0.5454430219292686 0.5455064013182913
+SF actual 358.27988424693898798267604693945331141388011 0 2.5502717024755954955136522710745946743796300 3.7792006608243437277795124970152008673112900 1.5 2.3 1015.000 1038.345000
+SF actual 358.27988424693898798267604693945331141388011 1 2.5502717024755954955136522710745946743796300 3.7792006608243437277795124970152008673112900 1.6 2.3 1016.000 1039.368000
+SF left 357.992 0 2.4678707387583364341529037982654492371983900 3.8626561487407539833292364075174864242776400 1.5 2.3 1015.000 1038.345000
+SF left 357.992 1 2.4678707387583364341529037982654492371983900 3.8626561487407539833292364075174864242776400 1.5 2.3 1015.000 1038.345000
+SF right 358.568 0 2.6327389300741334401923462232017631737126800 3.6958122308739207068115392338412797572566400 1.6 2.2 1016.000 1038.352000
+SF right 358.568 1 2.6327389300741334401923462232017631737126800 3.6958122308739207068115392338412797572566400 1.6 2.2 1016.000 1038.352000
+SF rounded 358.280 0 2.5503048344162349371726250107336062054555300 3.7791671318521826504409958691526180640839600 1.5 2.3 1015.000 1038.345000
+SF rounded 358.280 1 2.5503048344162349371726250107336062054555300 3.7791671318521826504409958691526180640839600 1.6 2.3 1016.000 1039.368000
+CRB actual 324.8 0 2.8942166354098028283237873181610826701809500 3.9134852216748768472906403940886699507389200 2.8942166354098028283237873181610826701809500 3.9134852216748768472906403940886699507389200 205 213
+CRB actual 324.8 1 2.8942166354098028283237873181610826701809500 3.9134852216748768472906403940886699507389200 2.9 3.9 205 213
+CRB treasury 325.604 0 3.1489178366871103451771503877540676161995000 3.6568961069274333239149396199063893563961100 3.1489178366871103451771503877540676161995000 3.6568961069274333239149396199063893563961100 205 212
+CRB treasury 325.604 1 3.1489178366871103451771503877540676161995000 3.6568961069274333239149396199063893563961100 3.1 3.7 205 213
+CRB later 324.122 0 2.6794312940341629073952050281311774545085900 4.1308519631496782075885006263073780860293300 2.6794312940341629073952050281311774545085900 4.1308519631496782075885006263073780860293300 204 212
+CRB later 324.122 1 2.6794312940341629073952050281311774545085900 4.1308519631496782075885006263073780860293300 2.7 4.1 204 212
+CRB one_aug 323.976 0 2.6331795833544528359268082518120533225201500 4.1777786008840160999580215818455688075659900 2.6331795833544528359268082518120533225201500 4.1777786008840160999580215818455688075659900 204 213
+CRB one_aug 323.976 1 2.6331795833544528359268082518120533225201500 4.1777786008840160999580215818455688075659900 2.6 4.2 204 213
+CRB all_aug 323.976 0 2.9161742842984027751305607441009415621545400 3.3965478924364767760574857396844210682272800 2.9161742842984027751305607441009415621545400 3.3965478924364767760574857396844210682272800 205 212
+CRB all_aug 323.976 1 2.9161742842984027751305607441009415621545400 3.3965478924364767760574857396844210682272800 2.9 3.4 205 212
+Log sensitivity and witnesses
+['SF', 1, {'bands': 43, 'log_share': 0.49851107, 'witness': [Decimal('370.78956812672919153403918527943222532882948'), [(Decimal('2.1'), Decimal('1037.336000')), (Decimal('2.0'), Decimal('1036.32000'))]], 'at_actual': 1}]
+['SF rounded bridge', 1, {'bands': 43, 'log_share': 0.49831051, 'witness': [Decimal('370.7896280'), [(Decimal('2.1'), Decimal('1037.336000')), (Decimal('2.0'), Decimal('1036.32000'))]], 'at_actual': 1}]
+['CRB', 0, {'bands': 11, 'log_share': 0.40195037, 'witness': [Decimal('338.68598536585365853658536585365853658536584'), [(Decimal('4.2752417998317914213624894869638351555929300'), Decimal('214')), (Decimal('4.0177594150728057814355369877699710646570200'), Decimal('213'))]], 'at_actual': 1}]
+['CRB', 1, {'bands': 11, 'log_share': 0.40195037, 'witness': [Decimal('338.6978830'), [(Decimal('4.3'), Decimal('214')), (Decimal('4.0'), Decimal('213'))]], 'at_actual': 0}]
+Probes 11800 8136
+SF left early 0 floor 2/5 first changed False second equal True intervals 671
+SF left early 0 floor 1 first changed False second equal True intervals 71
+SF left early 1 floor 2/5 first changed True second equal False intervals 1
+Erasure [(367.120796, 367.4160212952359)]
+SF left early 1 floor 1 first changed True second equal False intervals 1
+Erasure [(367.120796, 367.4160212952359)]
+SF right early 0 floor 2/5 first changed True second equal False intervals 1
+SF right early 0 floor 1 first changed True second equal False intervals 1
+SF right early 1 floor 2/5 first changed False second equal False intervals 671
+SF right early 1 floor 1 first changed False second equal False intervals 71
+SF rounded early 0 floor 2/5 first changed False second equal True intervals 671
+SF rounded early 0 floor 1 first changed False second equal True intervals 71
+SF rounded early 1 floor 2/5 first changed False second equal True intervals 671
+SF rounded early 1 floor 1 first changed False second equal True intervals 71
+CRB treasury early 0 floor 203/200 first changed False second equal False intervals 197
+CRB treasury early 1 floor 203/200 first changed False second equal True intervals 196
+CRB later early 0 floor 203/200 first changed True second equal False intervals 150
+CRB later early 1 floor 203/200 first changed True second equal False intervals 148
+CRB one_aug early 0 floor 203/200 first changed True second equal True intervals 218
+CRB one_aug early 1 floor 203/200 first changed True second equal True intervals 218
+SF prior history, effective year, posted, CPI growth, A, B and ceiling
+2020 1.8 3.0275517566359308599696899607488443866014400 1.8 1.8 1.9
+2021 .7 1.1033932777783362317092376098618496664354700 0.7 0.7 0.7
+2022 2.3 3.8208897844473314420553066256595169287058900 2.3 2.3 2.3
+2023 3.6 6.0003511404082805292643608446522911911640300 3.6 3.6 3.7
+2024 1.7 2.7576175533484710686558534249628081502851900 1.7 1.7 1.7
+2025 1.4 2.3887884320626928746640720475706218000756100 1.4 1.4 1.5
+Washington baseline and hypothetical
+355.854 2.5462656115821081327193402071362292445925000 2.55 first divergence levels 366.26454 366.52962
+356.1585 2.6340132212161905146130748260897129255542900 2.63 first divergence levels 366.56904 366.843255
+Seattle 2026 H1 and equal-weight H2 thresholds 367.134 365.39508 365.92524
+FEC approximated 1967 basis, multiplier, amount, schedule
+321.943 964.397 6.52943 130588.60000 130600
+322.1145 964.911 6.53291 130658.20000 130700
+area S48B 327.572 335.07 335.290 2.2889624265810264613581136360861123661363000 2.3561232339760419083438144896389190773326200
+area S400 331.062 340.279 340.4605 2.7840706574599319764877877859736242758154100 2.8388942252508593556493949773758389667192200
+Multnomah H2 3.0339407833969666609501975190523899354039000
+MO 313.50927272727272727272727272727272727272727 321.943 2.1520836559278223465624621223324697950067920 2.1050148395385238245523432444236170219548640
+MD 324.461 322.15283333333333333333333333333333333333333 2.6981607048169790248728305210999854420567300
+DOT, in millions
+324.8 402.72783632982021078735275883446993180409175
+324.122 401.88716676999380037197768133911965282083075
+325.604 403.72473651580905145691258524488530688158710
+Transit November 2.7350844551226176175065690839416405435302800 75.36126
+Postal November, December and January
+11 2 315.18966666666666666666666666666666666666667 321.17490909090909090909090909090909090909091 1.8989335810212975179254742142273353639208500 1.9858148902935692688740853390921233669885500
+12 2 315.18966666666666666666666666666666666666667 321.943 2.1426252341182927951318200998552194498762100 2.2091989056324816063132357342510171124476400
+1 2 315.18966666666666666666666666666666666666667 322.63218181818181818181818181818181818181818 2.3612814564083059560385910974815644913755100 2.4096337760649936704777758154085000671553300
+Market test 3638.359 324.461
+324.461 15398227 76991136
+330.75990909090909090909090909090909090909091 15422703 77113514
+325.604 15402669 77013343
+324.8 15399544 76997722
+324.122 15396910 76984550
+STB 204861.80880
+TIPS 325.60438369270335197443641458632100391614970
+WA wage 1.0352183696494866154437672152433297826073254 17.733290672095705722551732397118239176063484
+Lending comparisons in millions
+11 / 12 306.85716666666666666666666666666666666666667 314.56218181818181818181818181818181818181818 2.5109451524998823606264744731447209201517200 412 1649 2785 12485 59
+11 / 11 306.62981818181818181818181818181818181818182 314.56218181818181818181818181818181818181818 2.5869511593487913172175629008386778490379900 412 1651 2787 12494 60
+12 observations 306.85716666666666666666666666666666666666667 314.0985000000000000000000000000000000000000 2.3598384264557397225527837870279494857270700 411 1647 2781 12466 59
+adjacent mean 306.85716666666666666666666666666666666666667 314.83004166666666666666666666666666666666667 2.5982365302423548849817749083042436138855000 412 1651 2788 12495 60
+Additional SF precision and floor checks, left, actual, right
+357.992 ceiling 1.5 2.4 rates B 1.5 2.3
+358.27988424693898798267604693945331141388011 ceiling 1.6 2.3 rates B 1.6 2.3
+358.568 ceiling 1.6 2.3 rates B 1.6 2.2
+358.27888424693898798267604693945331141388011 ceiling 1.6 2.3 rates B 1.5 2.3
+358.280 ceiling 1.6 2.3 rates B 1.6 2.3
+SF rounding uncertainty 2.5499818235304491257293828703044750959674400 2.5505615822504619755499858530427537428136800
+no decreases log share 0.494022128675791601
+Clause 337.511 [(Decimal('1059.80'), (Decimal('1000'), Decimal('315.664'))), (Decimal('1060.90'), (Decimal('1000'), Decimal('315.664')))]
+Clause after binding ceiling [(Decimal('1077.09'), (Decimal('1077.09'), Decimal('340'))), (Decimal('1077.09'), (Decimal('1077.09'), Decimal('340')))]
+Rebasing every timely year instead (Decimal('1067.62'), (Decimal('1067.62'), Decimal('340')))
+Clause after binding floor [(Decimal('1059.80'), (Decimal('1000'), Decimal('315.664'))), (Decimal('1060.90'), (Decimal('1000'), Decimal('315.664')))] [(Decimal('1077.09'), (Decimal('1077.09'), Decimal('340'))), (Decimal('1077.09'), (Decimal('1077.09'), Decimal('340')))]
+Clause 330 [(Decimal('1045.42'), (Decimal('1045.42'), Decimal('330'))), (Decimal('1045.42'), (Decimal('1045.42'), Decimal('330')))]
+SF rates in tenths, amounts in cents. Growth rounded True strict ceiling False product
+mean 16 23 101600 519684/5
+Qian 16 22 101600 519176/5
+August 15 23 101500 207669/2
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded True strict ceiling False nearest
+mean 16 23 101600 103937
+Qian 16 22 101600 103835
+August 15 23 101500 103835
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded True strict ceiling False down
+mean 16 23 101600 103936
+Qian 16 22 101600 103835
+August 15 23 101500 103834
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded True strict ceiling True product
+mean 15 22 101500 103733
+Qian 15 22 101500 103733
+August 15 23 101500 207669/2
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded True strict ceiling True nearest
+mean 15 22 101500 103733
+Qian 15 22 101500 103733
+August 15 23 101500 103835
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded True strict ceiling True down
+mean 15 22 101500 103733
+Qian 15 22 101500 103733
+August 15 23 101500 103834
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded False strict ceiling False product
+mean 15 23 101500 207669/2
+Qian 16 22 101600 519176/5
+August 15 23 101500 207669/2
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded False strict ceiling False nearest
+mean 15 23 101500 103835
+Qian 16 22 101600 103835
+August 15 23 101500 103835
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded False strict ceiling False down
+mean 15 23 101500 103834
+Qian 16 22 101600 103835
+August 15 23 101500 103834
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded False strict ceiling True product
+mean 15 22 101500 103733
+Qian 15 22 101500 103733
+August 14 23 101400 518661/5
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded False strict ceiling True nearest
+mean 15 22 101500 103733
+Qian 15 22 101500 103733
+August 14 23 101400 103732
+Staff 2 18 M12 2026 absent
+SF rates in tenths, amounts in cents. Growth rounded False strict ceiling True down
+mean 15 22 101500 103733
+Qian 15 22 101500 103733
+August 14 23 101400 103732
+Staff 2 18 M12 2026 absent
+Observed SF 100000 product mean/Qian/August cents 519684/5 519176/5 207669/2
+SF August equal 100000 product 1 0.01188083 includes upper endpoint False
+SF Qian different 100000 product 43 0.49851107 includes upper endpoint True
+Observed SF 100000 nearest mean/Qian/August cents 103937 103835 103835
+SF August equal 100000 nearest 10 0.11880828 includes upper endpoint False
+SF Qian different 100000 nearest 43 0.49851107 includes upper endpoint True
+Observed SF 100000 down mean/Qian/August cents 103936 103835 103834
+SF August equal 100000 down 10 0.11880828 includes upper endpoint False
+SF Qian different 100000 down 43 0.49851107 includes upper endpoint True
+Observed SF 150000 product mean/Qian/August cents 779526/5 778764/5 623007/4
+SF August equal 150000 product 1 0.01188083 includes upper endpoint False
+SF Qian different 150000 product 43 0.49851107 includes upper endpoint True
+Observed SF 150000 nearest mean/Qian/August cents 155905 155753 155752
+SF August equal 150000 nearest 7 0.08316579 includes upper endpoint False
+SF Qian different 150000 nearest 43 0.49851107 includes upper endpoint True
+Observed SF 150000 down mean/Qian/August cents 155905 155752 155751
+SF August equal 150000 down 7 0.08316579 includes upper endpoint False
+SF Qian different 150000 down 43 0.49851107 includes upper endpoint True
+Observed SF 200000 product mean/Qian/August cents 1039368/5 1038352/5 207669
+SF August equal 200000 product 1 0.01188083 includes upper endpoint False
+SF Qian different 200000 product 43 0.49851107 includes upper endpoint True
+Observed SF 200000 nearest mean/Qian/August cents 207874 207670 207669
+SF August equal 200000 nearest 5 0.05940414 includes upper endpoint False
+SF Qian different 200000 nearest 43 0.49851107 includes upper endpoint True
+Observed SF 200000 down mean/Qian/August cents 207873 207670 207669
+SF August equal 200000 down 5 0.05940414 includes upper endpoint False
+SF Qian different 200000 down 43 0.49851107 includes upper endpoint True
+Observed SF 300000 product mean/Qian/August cents 1559052/5 1557528/5 623007/2
+SF August equal 300000 product 1 0.01188083 includes upper endpoint False
+SF Qian different 300000 product 43 0.49851107 includes upper endpoint True
+Observed SF 300000 nearest mean/Qian/August cents 311810 311506 311504
+SF August equal 300000 nearest 3 0.03564248 includes upper endpoint False
+SF Qian different 300000 nearest 43 0.49851107 includes upper endpoint True
+Observed SF 300000 down mean/Qian/August cents 311810 311505 311503
+SF August equal 300000 down 4 0.04752331 includes upper endpoint False
+SF Qian different 300000 down 43 0.49851107 includes upper endpoint True
+Observed SF 100033 product mean/Qian/August cents 12996387393/125000 6491841601/62500 20773753077/200000
+SF August equal 100033 product 1 0.01188083 includes upper endpoint False
+SF Qian different 100033 product 43 0.49851107 includes upper endpoint True
+Observed SF 100033 nearest mean/Qian/August cents 103972 103870 103868
+SF August equal 100033 nearest 8 0.09504662 includes upper endpoint False
+SF Qian different 100033 nearest 43 0.49851107 includes upper endpoint True
+Observed SF 100033 down mean/Qian/August cents 103970 103868 103868
+SF August equal 100033 down 11 0.13068910 includes upper endpoint False
+SF Qian different 100033 down 43 0.49851107 includes upper endpoint True
+August then mean cents at 365 (Fraction(102718, 1), Fraction(513588, 5)) (102718, 102718)
+August then mean cents at 367.25 (Fraction(2578950773, 25000), Fraction(2578950773, 25000)) (103158, 103159)
+August minus mean cents, period 25000 shift 25781 nearest [(-1, 4234), (0, 16531), (1, 4235)]
+August minus mean cents, period 25000 shift 25781 down [(-1, 4227), (0, 16559), (1, 4214)]
+Original-base target, ranges, common codes and closest common (cents) 106921 [(102894, 105980), (103000, 106090)] (103000, 105980) 2981 105980
+Tolerance, spread, choices and misses in cents 0 110 [105980, 106090] [941, 831]
+Tolerance, spread, choices and misses in cents 55 55 [105980, 106035] [941, 886]
+Tolerance, spread, choices and misses in cents 110 0 [105980, 105980] [941, 941]
+Exhaustive reset comparisons 33600
+Ordinary increases 2002-2025, 24 cases. Mismatches {'growth_first': [], 'scale_first': [2014, 2016, 2017], 'ceiling': [2002, 2003, 2004, 2005, 2011, 2012, 2013, 2015, 2018, 2019, 2020, 2023, 2025], 'floor_early': [2006, 2008, 2009, 2010, 2014, 2016, 2017, 2021, 2022, 2024], 'floor_direct': [2006, 2007, 2008, 2009, 2010, 2014, 2016, 2017, 2021, 2022, 2024]}
+Level bounds only, varying codes (year, growth first, scale first) [(2002, True, False), (2004, True, False), (2005, True, True), (2006, True, True), (2007, True, False)]
+Conditioning also on printed growth fixes all 24 direct codes.
+Common cutoff needs t greater than 103345/226051 2011 and at most 42147/121417 2014
+PASS

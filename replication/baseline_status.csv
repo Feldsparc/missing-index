@@ -1,0 +1,18 @@
+id,baseline_status,reason
+cra,lending,The calendar window lacks one CPI-W value. An available-month mean can be computed.
+z,lending,The calendar window lacks one CPI-W value. An available-month mean can be computed.
+c,lending,The calendar window lacks one CPI-W value. An available-month mean can be computed.
+rail,unresolved,The date convention cannot be inferred from a statute that leaves the choice of month open.
+rebates,missing,"Use Part D in this final rule covering Parts B and D. Prior §428.20 needs the October first month. See 2026-22743 under Definitions (Sec. 428.20) on the first month for which CPI-U data are available."
+postal,unresolved,Counting the latest twelve published values can reach back outside the year. The calendar reading cannot.
+colorado,unresolved,A published annual figure exists. The override covers several provisions with no single uniform prior clause to code.
+rent,missing,October is required under the previous Rule 1.12. The local index lacks it.
+pension,unresolved,The implementation letter leaves the prior treatment of a partial year uncertain.
+transit,unresolved,The county report describes the state instruction without establishing the complete underlying formula.
+pharmacy,computable,Both required regional half-year CPI-W levels are available under the original agreement.
+probation,unresolved,The amendment specifies a substitute. The full set of earlier terms remains unverified.
+ge,unresolved,The union reports a negotiated midpoint. The complete prior schedule and fallback terms remain unverified.
+auto,unresolved,The union reports a revision process. The earlier terms do not establish a unique numerical substitute in this record.
+aircraft,unresolved,The union reports a revision process. The earlier terms do not establish a unique numerical substitute in this record.
+district,unresolved,The comparison month rests on earlier practice. The vote does not establish a single binding prior formula.
+physicians,computable,Both required regional half-year CPI-W levels are available under the original agreement.

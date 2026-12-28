@@ -1,0 +1,17 @@
+case,frame,anchor,locator,computability_break,named_oct,unless_latest,calendar_break,authority,prior_visibility
+penalty,eCFR 1 3 4 7 8 17 23 29 35,CPI-U for October,47 CFR 1.80,1,1,1,1,1,development
+satellite,eCFR 2,most recent Consumer Price Index,17 USC 119(c)(2),0,0,0,0,0,development
+broadcast,FR 2025-21579,most recent Index published prior to December 1,37 CFR 381.10,0,0,0,0,0,development
+treasury,eCFR 45,not reported by the last day of the following month,31 CFR 356 App B index contingency,0,0,1,1,0,development
+postal-fixed-window,Order 9469,most recently available 12 monthly CPI-U values,39 CFR 3030.142(a),1,0,0,0,0,development
+postal-latest-values,Order 9469,most recently available 12 monthly CPI-U values,39 CFR 3030.142(a),0,0,0,0,0,development
+partd,eCFR 5,month of such applicable period (that is,42 CFR 428.20,1,1,1,1,0,development
+cra,FR 2026-00042,for each 12-month period ending in November,12 CFR 228.12,1,0,1,1,0,development
+c,FR 2026-00087,for each twelve month period ending in November,12 CFR 1003.2(g),1,0,1,1,0,development
+z,FR 2026-00085,for each 12-month period ending in November,12 CFR 1026.35(b),1,0,1,1,0,development
+rent,SF memo,12 month period ending October 31,prior §1.12,1,1,1,1,0,development
+pharmacy,MOA 88-4,second half 2024 to the second half 2025,II A,0,0,1,0,0,development
+physicians,MOA 88-2,second half 2024 to the second half 2025,II A,0,0,1,0,0,development
+wa,additional statute,calendar year prior to the date of determination,RCW 41.40.640,0,0,1,0,0,outputs unseen
+fec-published,additional rule,average over a calendar year,11 CFR 110.17(a)(d),0,0,1,0,0,outputs unseen
+fec-fixed-window,additional rule,average over a calendar year,11 CFR 110.17(a)(d),1,0,1,1,0,outputs unseen

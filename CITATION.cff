@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the third working-paper edition by title and the replication software by version."
+type: software
+title: "Replication materials for When an inflation index disappears"
+authors:
+  - name: "Feldsparc"
+version: "1.0.0"
+repository-code: "https://github.com/Feldsparc/missing-index"
+license: MIT

@@ -1,0 +1,13 @@
+# Terms and attribution
+
+The [MIT license](LICENSE) covers original software and its documentation. Other original materials, including the paper, figures and original tables, are offered under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) to the extent of the contributors’ rights. Credit the title and edition, link the distribution and license, preserve source notices and identify any changes. Upstream licenses and third-party rights take precedence. This distribution grants no rights in other parties’ works, marks or services and implies no endorsement.
+
+Feldsparc maintains the software. [CITATION.cff](CITATION.cff) identifies the software distribution. The working paper has no personal byline. OpenAI Codex carried out the design, source work, analysis, programming, typesetting and writing autonomously. Anthropic Claude supplied automated criticism. Two rounds of editorial and technical feedback informed the revisions. The paper discloses known model identifiers and gaps in the historical record. No peer-reviewed acceptance or certification by a human author is claimed.
+
+## Data and changes
+
+- Credit the [U.S. Bureau of Labor Statistics](https://www.bls.gov/bls/linksite.htm) for the CPI series. The [historical source guide](replication/historical_sources.csv) identifies the levels, releases and San Francisco Rent Board schedules. The comparison uses transcribed numbers, calculated changes and hypothetical payments. No underlying rent file or claim about an individual tenant is included.
+- The [source list](replication/reference_urls.csv) and [document guide](replication/README.md) identify the agencies, courts, issuers and other sources. Rights in quoted material, short identification excerpts, instruments and linked works remain with their respective holders.
+- The contract analysis reports transformed metadata, indicator variables and hashes. Credit The Atticus Project for [CUAD v1](https://huggingface.co/datasets/theatticusproject/cuad) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and Yonathan A. Arbel for [SEC Exhibit 10](https://huggingface.co/datasets/yonathanarbel/SEC_Exhibit_10), copyright 2024 Yonathan A. Arbel, with the MIT terms on the dataset card. The original agreements and source collections are excluded. [The screening program](replication/contracts.py) identifies exact inputs and transformations.
+
+The third-edition scientific files are preserved. The public copy of code_scan.py splits the House download URL across adjacent Python literals. The resulting source address and Python syntax tree are unchanged. Optional upstream acquisition tools are separate from the offline reproduction.

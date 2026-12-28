@@ -1,0 +1,41 @@
+\section{Which rents agree?}
+
+The following calculations hold the two-step rate convention fixed, rounding growth first. The comparison range runs from \(m\) to \(1.07m\). It brackets the observed growth and allows modest increases. The range does not describe historical frequencies, and 7\% here limits index growth for illustration, independently of the legal cap on rent growth. Figure~\ref{exposure} uses the same range twice to answer different questions.
+
+\subsection{Same first rent, different second rent}
+
+For the mean and Qian's December substitution, Proposition~\ref{measure} gives 43 disagreement intervals totaling 49.85\% of the range's logarithmic length. At 370.79 the rates would be 2.1\% and 2.0\%. At 371.820 they are 2.3\% and 2.2\%. The first result in Table~\ref{vote} survives cent rounding for every starting rent in Figure~\ref{exposure}. The common carry exceeds \$1,000, so any distinct rates differ by at least one dollar in the product. This check follows arithmetically from the rate step.
+
+The small initial interval includes a modeled decline for December. Excluding decreases reduces coverage to 49.40\%. Using the mean rounded to 358.280 leaves the posted rates unchanged and gives 49.83\% on the same range. Precision of \emph{inputs} matters too (Williams 2006). The first-growth threshold for 2.6\% is \(349.370(1.0255)=358.278935\), less than .001 below the mean. Allowing the three levels used for the first increase to vary independently by .0005 permits growth from 2.549982\% to 2.550562\%, straddling the threshold. All main calculations use the printed values.
+
+\begin{figure}[htbp]
+\centering
+\input{bands}
+\par\smallskip{\tstyle Increase in the next index relative to the geometric mean, log scale.\\
+Dark bars mark disagreement in A and agreement in B. Ticks above and below the strips mark October 2026. Percentages measure log length.\par}
+\caption{Second rents under two substitutions for the geometric mean}\label{exposure}
+\raggedright\notesize
+Alt text: The October reading falls in a dark band for December in A and in a gap for August in B. In B nearest cents expand one exact interval to ten at \$1,000. At \$1,000.33 there are eight and the original interval disappears.
+\end{figure}
+
+\subsection{Different first rents, same second rent}
+
+Consider August 2025 alone. This is an analytical comparison outside the three proposals. The first full increases give \$1,015 for August and \$1,016 for the mean per \$1,000 initially. With both products exact, these coprime carries can agree at the next date only if their gross factors in thousandths are 1,016 and 1,015, respectively. A larger multiple would breach the cap. Inverting both rate cells gives the entire interval
+\begin{equation}
+[357.992(1.0255),\,m(1.0255))=[367.120796,\,367.416021\ldots).\label{exactband}
+\end{equation}
+Scaling the original rent leaves this equality unchanged. The interval covers 1.19\% of the log range.
+
+On any cell where August's second rate is one tenth above the mean's, write \(j\) for the mean's rate in tenths of a point. At a \$1,000 start the difference in cents before final rounding is
+\[
+\{1015(1001+j)-1016(1000+j)\}/10=1.5-0.1j.
+\]
+Thus cent ties cluster near \(j=15\), subject to the half-cent boundaries. With payments rounded to nearest cents at both dates, the number of intervals rises to ten at \$1,000, covering 11.88\%. At an index of 365, August yields \$1,027.180 and the mean \$1,027.176 before final rounding. Both become \$1,027.18. Rounding \emph{down} at both dates gives ten intervals as well, though at 365 the two rents would differ. At \$3,000, rounding down gives four intervals against three for nearest cents. Neither count alone locates the ties.
+
+Cent rounding can also remove the original interval. At 367.25, August gives the factors 1.015 then 1.016 and the mean reverses the order. Start at \$1,000.33. Rounding to cents yields first rents of \$1,015.33 and \$1,016.34. Applying the next factors gives \$1,031.58 and \$1,031.59. The same cent difference holds throughout (\ref{exactband}).
+
+The four round starting rents in panel B occupy the same residue class for this cell. By Proposition~\ref{period}, adding 25,000 starting cents adds exactly 25,781 final cents to each path. Among 25,000 consecutive starting cents, August ends one cent lower in 4,234 cases, equal in 16,531 and one cent higher in 4,235. With cent floors the corresponding counts are 4,227, 16,559 and 4,214. These counts exhaust a period under fixed factors. They carry no inference about how rents are distributed.
+
+Even the observed endpoint illustrates the importance of specifying the pair. Compare August directly with Qian's proposal, a further exploratory calculation. At \$1,000, the second amounts before rounding are \$1,038.345 and \$1,038.352. Nearest cents give \$1,038.35 for both despite different first rents. At \$1,500 the corresponding amounts are \$1,557.52 and \$1,557.53 after rounding. Neither alternative was imposed.
+
+For these results the calculation partitions the range at every half-step of CPI growth for each denominator. Each boundary is assigned to the cell on the right. The upper endpoint is tested separately. A second calculation inverts the final rate cells and intersects their scaled ranges. Both give the same intervals, including endpoint membership. The cent examples were examined after seeing the published rates.

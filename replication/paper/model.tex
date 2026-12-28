@@ -1,0 +1,76 @@
+\section{When does a choice wash out?}
+
+Call the replacement level a \emph{bridge}. Compare two bridges \(b<c\) for the same original index \(x>0\), payment \(P>0\) and later index \(z>0\). The objective examined here is independence of the second obligation from the bridge, conditional on the same outer observations. It need not maximize welfare or compensate the party that paid more in the first period.
+
+Write \(R_q(y)=q\lfloor y/q+1/2\rfloor\) for nearest rounding with ties upward, and \(R_0(y)=y\). A rule can round CPI growth to step \(d\), apply a share \(a>0\), constrain the gross factor to \([\ell,h]\), and round that factor to step \(e\). With \(0<\ell\le h\le\infty\), nonnegative steps and positive factors and carries, write
+\begin{align}
+g(r)&=R_e\big(\min\{h,\max\{\ell,1+a R_d(r-1)\}\}\big),\label{factor}\\
+p_m&=R_q(Pg_1(m/x)),\qquad
+T_m(z)=R_q(p_m g_2(z/m)).\label{pay}
+\end{align}
+Subscripts allow different terms at the two dates. Rounding the gross factor instead of its increase is equivalent when the number \(1\) lies on the rate lattice. Here \(p_m\) is the amount carried. If the ledger carries the exact product but posts a rounded payment, omit the first \(R_q\) for the carry. Equality of two displayed amounts need not then mean equal carries.
+
+Define the equality set \(E=\{z>0:T_b(z)=T_c(z)\}\). A point in \(E\) represents \emph{erasure} only when first obligations differed. When they agreed, first-stage rounding may have absorbed a change. This distinction lets a drafter test each stage separately.
+
+\begin{proposition}\label{measure}
+Suppose the two carries equal \(p\). Let \(H(r)=R_q(p g_2(r))\) be a nonconstant nondecreasing right-continuous step function with locally finite positive jumps at \(t_i\). Then
+\begin{equation}
+E^{c}=\bigcup_i [b t_i,c t_i).\label{jumps}
+\end{equation}
+For \(1\le n<\infty\) distinct jumps in increasing order, put \(L=\log(c/b)\). The logarithmic length of disagreement is
+\begin{equation}
+L+\sum_{i=2}^{n}\min\{L,\log(t_i/t_{i-1})\}.\label{length}
+\end{equation}
+The number of disagreement components equals one plus the number of consecutive log gaps strictly greater than \(L\).
+\end{proposition}
+\begin{proof}
+The outputs differ exactly when there is a jump in \((z/c,z/b]\). Solving for \(z\) proves (\ref{jumps}). On a log scale each interval has length \(L\) and both endpoints increase with the jump. The first contributes its full length. Each later one contributes the smaller of its length and the distance from the previous right endpoint. Abutting intervals form a single component because the left endpoint is included. This proves (\ref{length}) and the count.
+\end{proof}
+
+Under these assumptions every nonzero substitution difference matters somewhere. For a whole range of admissible bridges with common carry, only the extremes need comparison, by monotonicity in the denominator. On a bounded observation range, first intersect each interval with the range and count only the part to the right of the preceding union. Check endpoint membership separately. The log scale makes exposure invariant to a change of index units. Neither the range nor the measure supplies probabilities.
+
+\subsection{Different carries and complete enumeration}
+
+With fully continuous escalation, participation \(a\) in both periods and no effective constraints, the product is
+\[
+P\{(1-a)^2+a(1-a)(m/x+z/m)+a^2 z/x\}.
+\]
+If \(a=1\), cancellation always holds. For \(a\ne1\), distinct bridges give equality only at \(z=bc/x\). Thus partial participation alone can remove almost all equality. Rounding can restore whole intervals.
+
+At the high end there is a useful exclusion. Suppose the distinct carries are on the same payment lattice of step \(q>0\), and both histories eventually attain the same finite upper factor of at least one. The products then differ by at least \(q\). A half-open payment bin cannot contain both, so equality fails for every sufficiently large \(z\). The factor condition matters. With first amounts 5 and 6, a factor of 0.4 and whole-unit rounding, both become 2.
+
+For \(q>0\) the following inverse calculation returns all of \(E\). For each common possible payment \(kq\), work back through (\ref{pay}) separately in each history.
+\begin{enumerate}
+\item Start with the half-open interval from \((k-1/2)q\) to \((k+1/2)q\), divided by that history's positive carry. At any rounding step \(s>0\) replace both boundaries \(v\) by
+\[
+s\lceil v/s\rceil-s/2.
+\]
+This is the first argument producing a rounded code at least \(v\). It therefore works for the exclusive upper boundary too. Begin with \(s=e\), skipping a zero step. Discard empty intervals.
+\item For the resulting interval \([u,v)\), reject if \(u>h\) or \(v\le\ell\). Remove the lower bound if \(u\le\ell\), and the upper if \(v>h\). These are precisely the constant portions of the clamp included by the interval.
+\item Subtract one and divide by \(a\) at finite boundaries. Invert rounding at \(s=d\) as above. Add one, multiply by \(m\) and restrict to \(z>0\).
+\item Intersect the two histories' intervals for that payment. Take the union over payments.
+\end{enumerate}
+Each step is an exact preimage. Membership in one of the intersections is necessary and sufficient for agreement. With \(q=0\) enumerate rounded factor codes instead and match equal products. If only the input is rounded, enumerate its codes on the unsaturated range and include saturated tails. A finite effective cap and at least one lattice give a finite enumeration. Continuous pieces without rounding reduce to equality of affine functions, including isolated solutions. Unbounded schedules can be restricted to compact ranges or handled by a tail bound. For instance, in the whole-dollar royalty rule discussed below, the floor eventually stops binding. For first dollars \(p,v\) and substitutes \(b,c\), agreement then requires
+\[
+z|p/b-v/c|\le 1+(p+v)d/2,
+\]
+because each payment rounds by at most half a dollar and each growth rate by at most \(d/2\). The enumeration can stop beyond this bound for distinct slopes.
+
+The implementation compared inverse images with direct payments on 11,800 simple and 8,136 layered probes. The tests include clipping, ties and both sides of boundaries and overlap in part. The original global enumeration uses rational arithmetic with the geometric mean supplied at 44 significant digits. For the local rent calculations below, squaring the positive index boundaries makes every comparison rational, even with the exact geometric mean.
+
+\subsection{When rounding to cents reverses a conclusion}
+
+For a given pair of rate cells, suppose the first and second gross factors are \(u_1,u_2\) in one history and \(v_1,v_2\) in the other. Write \(Q\) for nearest integer with ties up or for the integer floor, applied at both dates. Express starting rent \(n\) in integer cents. Equality without either rounding means \(u_1u_2=v_1v_2\). Rounding \emph{only} the identical final products would preserve equality. Carrying rounded amounts can do otherwise.
+
+\begin{proposition}\label{period}
+Let the positive rational factors satisfy \(u_1u_2=v_1v_2=g\). Let \(N\) be a common multiple of the reduced denominators of \(u_1,v_1,g\). For all positive integer starting payments, the difference
+\[
+Q\big(u_2 Q(u_1n)\big)-Q\big(v_2 Q(v_1n)\big)
+\]
+is periodic in \(n\) with \(N\) a period.
+\end{proposition}
+\begin{proof}
+Both rounding rules commute with translation by integers. Adding \(N\) to \(n\) increases the first payments by \(Nu_1\) and \(Nv_1\). It increases each second payment by the same integer \(Ng\). Subtracting cancels that shift.
+\end{proof}
+
+Testing any one period thus settles whether exact agreement on a rate cell survives every starting rent in whole cents, for rates independent of rent. A sample of round dollar amounts may test only a single residue. If two amounts before final rounding are \(u<v\) in cents, nearest cents agree exactly when \((u,v]\) contains no half-integer. A gap below one cent is necessary but can still straddle a threshold. The next section shows both effects.

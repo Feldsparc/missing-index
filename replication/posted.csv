@@ -1,0 +1,36 @@
+claim,source,locator,value,unit
+SF 2026,sfrate,page 1 effective March 2026,1.6,percentage
+SF 2027,sfrate,page 1 effective March 2027,2.3,percentage
+CRB initial,2025-21579,SESAC and GMR adjustment calculation,199,dollars per station
+CRB 2026,2025-21579,37 CFR 381.5(c)(3)-(4),205,dollars per station
+CRB 2027,2026-24051,37 CFR 381.5(c)(3)-(4),213,dollars per station
+Washington,watable,PERS Plan 2 retirement January 1 to July 1 2025,2.55,percentage
+Wyoming population,fecpage,Wyoming Senate table,461419,voting age population
+House one district,fecpage,2026 House nominees one representative,130600,dollars
+FEC multiplier,fecdraft,Senate table header,6.52944,multiple
+2024 US priorcert,priorcert,1974 and 2024 annual average,939.672,index
+2025 US certification,certification,1974 and 2025 annual average,964.398,index
+PRC market test,market,FY2027 page 4,15398227,dollars
+PRC fiscal average,market,FY2027 page 4,330.235,index
+TIPS,tips,October index number,325.604,index
+Postal bridge,postal,continuing October replacement,324.461,index
+Missouri,pension,COLA computation before plan exceptions,2.152,percentage
+Maryland,mdnotice,uncapped July 2026 rate,2.698,percentage
+Washington wage,wages,2027 statewide minimum,17.73,hourly dollars
+Colorado,cofiscal,change in TABOR refunds FY2026-27,-19814351,dollars
+Colorado next,cofiscal,change in TABOR refunds FY2027-28,99286,dollars
+Rail,2026-15847,liability cap table,401900000,dollars
+STB initial,2026-00535,49 USC 14903(a) schedule,204862,dollars
+STB reversal,2026-08747,49 USC 14903(a) schedule,199408,dollars
+CRA lower,2026-00042,intermediate lower threshold,412,millions of dollars
+CRA upper,2026-00042,small bank upper threshold,1649,millions of dollars
+Reg Z smaller,2026-00085,smaller threshold,2785,millions of dollars
+Reg Z larger,2026-00085,larger threshold,12485,millions of dollars
+Reg C,2026-00087,asset threshold,59,millions of dollars
+Postal 11 initial,postal,page 3 November data,1.899,percentage
+Postal 11 final,postal,page 5 November data,1.986,percentage
+Postal 12 initial,postal,page 3 December data,2.143,percentage
+Postal 12 final,postal,page 5 December data,2.209,percentage
+Postal 1 initial,postal,page 3 January data,2.361,percentage
+Postal 1 final,postal,page 5 January data,2.410,percentage
+Transit,transit,May 12 packet p 176 item 8c(2),75.36,dollars

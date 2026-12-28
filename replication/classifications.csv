@@ -1,0 +1,83 @@
+id,disposition,basis
+1,shared,October penalty adjustment family. No separate inference of implementation.
+2,test,satellite historical examples. Cross-reference most recent in statute / notice
+3,shared,October penalty adjustment family. No separate inference of implementation.
+4,shared,October penalty adjustment family. No separate inference of implementation.
+5,test,Part D applicable period starts with October
+6,outside,November
+7,shared,October penalty adjustment family. No separate inference of implementation.
+8,shared,October penalty adjustment family. No separate inference of implementation.
+9,shared,CMS definitions or related provisions. Check final 2026-22743.
+10,outside,five-year review date
+11,unresolved,definition alone cannot settle exposure
+12,outside,period ends in June. No unique October input specified
+13,unresolved,annual index change. Implementation unverified
+14,outside,historical cap date and special measure
+15,outside,review date
+16,supplement,Fiscal year 12 slots. PRC market test maximum reconstructed separately.
+17,shared,October penalty adjustment family. No separate inference of implementation.
+18,unresolved,annual index change. Implementation unverified
+19,unresolved,general adjustment or event-dependent comparison
+20,shared,penalties with historical October 2018 example
+21,unresolved,quarter or earnings comparison
+22,unresolved,contract leaves selector open
+23,shared,October penalty adjustment family. No separate inference of implementation.
+24,unresolved,general adjustment or event-dependent comparison
+25,unresolved,definition alone cannot settle exposure
+26,unresolved,preceding twelve months
+27,outside,period ends in June. No unique October input specified
+28,unresolved,definition alone cannot settle exposure
+29,shared,October penalty adjustment family. No separate inference of implementation.
+30,unresolved,general adjustment or event-dependent comparison
+31,unresolved,month before rebate period. Requires start date
+32,outside,five-year review date
+33,unresolved,monthly inputs in annual window. Adjustment unverified
+34,unresolved,monthly inputs in annual window. Adjustment unverified
+35,shared,October penalty adjustment family. No separate inference of implementation.
+36,outside,currency comparison or foreign example
+37,outside,macroeconomic variable
+38,outside,currency comparison or foreign example
+39,outside,historical October example
+40,outside,window ends in June. No unique October input specified
+41,unresolved,general adjustment or event-dependent comparison
+42,unresolved,inflation-indexed debt illustration or computation
+43,outside,June
+44,outside,June 1 threshold language
+45,test,Treasury CPI contingency
+46,outside,period ending June 30. No unique October input specified
+47,unresolved,general adjustment or event-dependent comparison
+48,unresolved,chained annual measure through March
+49,unresolved,inventory indexing choices
+50,outside,June 1 threshold language
+51,outside,disclosure changes
+52,outside,June 1 threshold language
+53,unresolved,chained annual measure through March
+54,unresolved,chained annual measure through March
+55,unresolved,multiple cross-references including Regulation Z
+56,unresolved,general adjustment or event-dependent comparison
+57,outside,January 2030 illustration
+58,outside,June 1 threshold language
+59,outside,currency comparison or foreign example
+60,unresolved,general adjustment or event-dependent comparison
+61,unresolved,definition alone cannot settle exposure
+CPI-U-2,outside,savings bonds use March and September endpoints. October example
+CPI-U-4,shared,CMS definitions or related provisions. Check final 2026-22743.
+CPI-U-5,shared,October penalty adjustment family. No separate inference of implementation.
+CPI-U-6,shared,October penalty adjustment family. No separate inference of implementation.
+CPI-U-7,outside,latest and historical comparison
+CPI-U-8,outside,September to September
+CPI-U-11,unresolved,hospital-specific period
+CPI-U-13,shared,October penalty adjustment family. No separate inference of implementation.
+CPI-U-14,supplement,Fiscal year 12 slots. PRC market test maximum reconstructed separately.
+CPI-U-16,unresolved,annual comparison
+CPI-U-17,unresolved,Part D threshold in October window. Check separately from rebate benchmark.
+CPI-U-18,unresolved,annual comparison
+CPI-U-20,outside,latest and historical comparison
+CPI-U-21,shared,October penalty adjustment family. No separate inference of implementation.
+CPI-U-22,shared,October penalty adjustment family. No separate inference of implementation.
+CPI-U-25,shared,penalties with historical October 2018 example
+CPI-U-27,outside,June endpoint
+CPI-U-28,unresolved,cost-sharing calculation
+CPI-U-30,unresolved,cost-sharing calculation
+CPI-U-38,unresolved,cost-sharing calculation
+CPI-U-47,shared,October penalty adjustment family. No separate inference of implementation.

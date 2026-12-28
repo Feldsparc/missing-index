@@ -1,0 +1,17 @@
+case,actual_intervention,observed,interpretation
+penalty,1,M-26-11 no increase,October absent. STB used November before reversal. One centralized choice.
+satellite,0,2025-21694 September,17 USC 119(c)(2) and notice recite most recent. eCFR 2 October examples are historical.
+broadcast,0,2025-21579 September,37 CFR 381.10 does not need a particular October.
+treasury,0,Treasury November 26 announcement,Mechanical fallback used. Contingent publication is implementation under this definition.
+postal-fixed-window,1,Order 9469,12 consecutive months unavailable. Omit one then fix a value.
+postal-latest-values,1,Order 9469,12 actual observations available over 13 months. Commission changed method anyway.
+partd,1,2026-22743,First month is October and replacement rule made after gap.
+cra,1,2026-00042,One monthly slot empty. Available-observations reading avoids mechanical failure.
+c,1,2026-00087,One monthly slot empty. Available-observations reading avoids mechanical failure.
+z,1,2026-00085,One monthly slot empty. Available-observations reading avoids mechanical failure.
+rent,1,Amended 1.12,October missing. Geometric mean under amended rule.
+pharmacy,1,88-4 amendment,Published half-year inputs both available. Agreement replaces rate.
+physicians,1,88-2 amendment,Same rationale as pharmacy. Shared template.
+wa,NA,July 2026 schedule,Compatible with issued aggregate. Arithmetic cannot rule out a separate intervention.
+fec-published,NA,2026 schedule and Labor certification,Compatible with certified average. Arithmetic cannot rule out a separate intervention.
+fec-fixed-window,NA,Same schedule,October missing in literal monthly sequence. Aggregate published.

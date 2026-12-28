@@ -1,0 +1,302 @@
+{
+  "archive": null,
+  "commands": [
+    [
+      "reproduce.py"
+    ]
+  ],
+  "directory": "replication",
+  "files": {
+    "CITATION.cff": {
+      "bytes": 325,
+      "sha256": "102546e721cc868397778f918f02878bb9490ec9ba96bbd352c448cb3a1ec303"
+    },
+    "LICENSE": {
+      "bytes": 1083,
+      "sha256": "9d2ffc0d6105e6ff8ebe9d952eb1f2c1a16942dd1251f7635b3cb10f27fca765"
+    },
+    "NOTICE.md": {
+      "bytes": 2723,
+      "sha256": "264df336d5753b19c1dbb516a17dc598a7936e381d568e35b6d24b2b14e685f2"
+    },
+    "README.md": {
+      "bytes": 3621,
+      "sha256": "59d01115995d01fb22fe30db2f2a6eb1a8810e76c740c31b8bb0a7dc41751421"
+    },
+    "RELEASE.md": {
+      "bytes": 578,
+      "sha256": "fe5bc8e2ff749667afd8fd4d96f9c677755b4f14d138671da86494fd22734245"
+    },
+    "checks.py": {
+      "bytes": 2892,
+      "sha256": "bf0bb2f3c8ab44b6c858534b2e7241532011f439f0dfd6ff732ffb3dea81e6c0"
+    },
+    "replication/README.md": {
+      "bytes": 17274,
+      "sha256": "46cf1f44dbce87665f261b395b9caf2cb2c3adca230909505589d267747b4bae"
+    },
+    "replication/additional.csv": {
+      "bytes": 2687,
+      "sha256": "e59bcf8771dd0df4a6d40c2cf96154143dc6ddbdbc0806a73380b8921d91f79c"
+    },
+    "replication/anchors.py": {
+      "bytes": 1326,
+      "sha256": "950fa1f19817a72f7cab600ab19ad3e5ab799dcd23e906f40dd4e38e398c2113"
+    },
+    "replication/audit.csv": {
+      "bytes": 1047,
+      "sha256": "8ee440d1bbb9ca2895c2e3b0e33a9669b447d538a3987b82136e06032e44cf46"
+    },
+    "replication/bands.tex": {
+      "bytes": 3811,
+      "sha256": "cc84f308e641a4c5e77153df7c56e7c61429d1095f0e3638cbdcc9626bc4a86c"
+    },
+    "replication/baseline_status.csv": {
+      "bytes": 2067,
+      "sha256": "ed7f4e41232ac71f3bf519f00a94554a498b91c5c59fd3a1eac4a464bf7566f6"
+    },
+    "replication/cases.csv": {
+      "bytes": 6175,
+      "sha256": "d8b7da7888d6edcdd44fc2b18653866d4f33478c0c281aecef4f903ac2ab4a96"
+    },
+    "replication/cfr.csv": {
+      "bytes": 15409,
+      "sha256": "3a3e9105bbefbf4e9225bcfa2abc3ee788bbcb0c735ba73280096c83f9913126"
+    },
+    "replication/chart.py": {
+      "bytes": 2337,
+      "sha256": "4e6c72939eeb04ea912f0c2939849b8db340b6301f4daee9200c6631ac3be009"
+    },
+    "replication/checks.py": {
+      "bytes": 1837,
+      "sha256": "310cede7308ffc3258f726d590b69c2cc8991b65ab4458f536e4704f8a32844c"
+    },
+    "replication/classifications.csv": {
+      "bytes": 4867,
+      "sha256": "b6d4481670459a3435e57e13fdfc4ac55f3e529d529dbe4a329b7b5753e6e884"
+    },
+    "replication/clause.py": {
+      "bytes": 2461,
+      "sha256": "561c2c97490941fbd21932b594954d3785f3cb0cf1dd14dabce085db7f5ba845"
+    },
+    "replication/code_scan.py": {
+      "bytes": 1774,
+      "sha256": "897454f2445062efb94314de519bc5e8f9f7009a9b23d5b31a07b6d9d306f896"
+    },
+    "replication/contracts.csv": {
+      "bytes": 62164,
+      "sha256": "ba30682d30180518f3dec8faa02493498b21c6858f2bd5d0ca5f21e55eaf4b70"
+    },
+    "replication/contracts.py": {
+      "bytes": 3770,
+      "sha256": "785e4c3e9a856e1781ba9db12392944c595f5ab2d106450c657338caa74b9374"
+    },
+    "replication/decisions.csv": {
+      "bytes": 1669,
+      "sha256": "2aa273be9b670f1769b8173607b108158e3bd609e9e8b20abd576c319923c77d"
+    },
+    "replication/discover.py": {
+      "bytes": 2478,
+      "sha256": "4dec3a42e15ee5815e95ff4c982b979bf45200c6b4f79b7da3f83549b28a035e"
+    },
+    "replication/documents.json": {
+      "bytes": 18627,
+      "sha256": "787ab9d184bc64d22070300898c25d261872682d3609bde7ac0359fd312bda74"
+    },
+    "replication/ecfr.csv": {
+      "bytes": 17366,
+      "sha256": "e227710a2a781d919e68f73323bb398ac765e3e538c194d9261671631624d8a7"
+    },
+    "replication/ecfr.py": {
+      "bytes": 887,
+      "sha256": "0cb1bfa02bfbcf3c77e4bdfc99be1dec3e183a6245682d0fd611ca3d2649ec9f"
+    },
+    "replication/examples.py": {
+      "bytes": 5835,
+      "sha256": "c6d71bf6aa833e5960ca619ca6712275f395687b517b99b2a36368c5e05245c1"
+    },
+    "replication/frames.py": {
+      "bytes": 3083,
+      "sha256": "020d3891f0b5e5d1266da565b856368281e93b7f0ba09206df0c125b5122a770"
+    },
+    "replication/historical_sources.csv": {
+      "bytes": 3240,
+      "sha256": "44c4adb7d42436cce5ea4267f693372acb89a5722497d2940549855ac2b88614"
+    },
+    "replication/history.csv": {
+      "bytes": 2831,
+      "sha256": "cad8e7ac4a40b5fef2bac569d461af8b28d6083f0edcced4abc9a0876a820e74"
+    },
+    "replication/history.py": {
+      "bytes": 7945,
+      "sha256": "9bb5dcbc2e5597e35ea5cfa7bc4b36b423923ea470c9412f222ff93a5a94288c"
+    },
+    "replication/history_rows.tex": {
+      "bytes": 159,
+      "sha256": "fef96b16e885fd3c3c3b9edad79bd74d1ad52f9cc21dda35ff0849c9ad485c30"
+    },
+    "replication/inputs.sha256": {
+      "bytes": 1763,
+      "sha256": "341444e7b8ea412cc34bdd388bcc350e873e250b0a180c2e39cde1099087b8eb"
+    },
+    "replication/law.py": {
+      "bytes": 4163,
+      "sha256": "5e9f55be2ea05dcf0473989d387d9a13ff40f0225863a95f87fe91c50c10e1ce"
+    },
+    "replication/limits.tex": {
+      "bytes": 595,
+      "sha256": "2ba6137ef3630f517dc9649f6a5f7bdf9670ea669210da1fd04cb7fb4e92cbf6"
+    },
+    "replication/ordinary.csv": {
+      "bytes": 760,
+      "sha256": "f9154c3dd99031948760e66a75851353f295bcfaa1e406b2117dac32c8f249bb"
+    },
+    "replication/panel.py": {
+      "bytes": 4445,
+      "sha256": "c226608f47faa327d86e6fd612e6824f8f8d7168764cdc3e47ff98e919170539"
+    },
+    "replication/paper/README.md": {
+      "bytes": 414,
+      "sha256": "6a148649658f848a6f1c9f45c9189a733d98cf375e55433e9256df1048bd6040"
+    },
+    "replication/paper/abstract.tex": {
+      "bytes": 672,
+      "sha256": "3ac9f7a9141dc89b962f8f3c57a4fe2f60e828fd14d0d2458576a3a7f59b31c9"
+    },
+    "replication/paper/applications.tex": {
+      "bytes": 5416,
+      "sha256": "18943525706f452b95c058387ef44d09fc9f0196d3f20f648ba4f89b5dba0a15"
+    },
+    "replication/paper/bands.tex": {
+      "bytes": 3811,
+      "sha256": "cc84f308e641a4c5e77153df7c56e7c61429d1095f0e3638cbdcc9626bc4a86c"
+    },
+    "replication/paper/closing.tex": {
+      "bytes": 2687,
+      "sha256": "6f39f34479ce4509b3dedf360fd0fe54f071169535cfd51542e945bce03186d9"
+    },
+    "replication/paper/decision.tex": {
+      "bytes": 13149,
+      "sha256": "09410da03659bdfa96ab19d8811bb83a519310c061250a91456ed8c25eaca013"
+    },
+    "replication/paper/evidence.tex": {
+      "bytes": 11882,
+      "sha256": "737e2b7e11d3478c9ee7478b65f6e69fc9d0c0e0c8e5d66e963a9562836a7283"
+    },
+    "replication/paper/history_rows.tex": {
+      "bytes": 159,
+      "sha256": "fef96b16e885fd3c3c3b9edad79bd74d1ad52f9cc21dda35ff0849c9ad485c30"
+    },
+    "replication/paper/limits.tex": {
+      "bytes": 595,
+      "sha256": "2ba6137ef3630f517dc9649f6a5f7bdf9670ea669210da1fd04cb7fb4e92cbf6"
+    },
+    "replication/paper/model.tex": {
+      "bytes": 8084,
+      "sha256": "6e3ec08ae250bee13f756c90566be83c034d2483d67ff5b7f13b8e03a750e066"
+    },
+    "replication/paper/paper.pdf": {
+      "bytes": 155524,
+      "sha256": "b4ac965b88ca790d04b887cabe48e02516cdc8cd996aaf2ad2ab034253a232b2"
+    },
+    "replication/paper/paper.tex": {
+      "bytes": 2047,
+      "sha256": "9fd49c3448ffe56a2cd1f925f5ce63439b9179e5d0760cfb99eb44fb054748d9"
+    },
+    "replication/paper/policy.tex": {
+      "bytes": 7055,
+      "sha256": "fe6b898e73aa8c495d8f9dd980380d1c9a1f64426590bdde6382a932748a0573"
+    },
+    "replication/paper/register.tex": {
+      "bytes": 3460,
+      "sha256": "ddfdda2dcb941be36a53d9938a65e641fff410f2b407198b19f75e0954c3d289"
+    },
+    "replication/paper/sources.tex": {
+      "bytes": 11981,
+      "sha256": "4b4bdc4dcfdb301e807cf5337fed493f98c6a969e2058d749551dfb82a030826"
+    },
+    "replication/paper/weights.tex": {
+      "bytes": 5433,
+      "sha256": "12072bfbe95949d00b5408eb1033bb0d12b8fcad46b64d5668a6b04697a4e0a3"
+    },
+    "replication/posted.csv": {
+      "bytes": 2325,
+      "sha256": "16f4901b1cd97d78c4964c1765d689ba1849b80a36e95e0c354f88cf56564bb9"
+    },
+    "replication/precision.py": {
+      "bytes": 10370,
+      "sha256": "1f0dc782803309be91116f36ba2f293decd4e414316a57963f6de185c70c647c"
+    },
+    "replication/predictions.csv": {
+      "bytes": 1731,
+      "sha256": "528c54cf6fce242e477a4aae357bb8ff332200b150624a81080b34d1b1ccff40"
+    },
+    "replication/prices.csv": {
+      "bytes": 139979,
+      "sha256": "3e35f15c39a7d46efdd04bb269346a649535eb443a3163fa96f55d8fbee16c3a"
+    },
+    "replication/prices.py": {
+      "bytes": 1745,
+      "sha256": "251c3f6645f50539ef98e05bcc9d02144f7ee39cbf304cb8ba4e2b867221bcf2"
+    },
+    "replication/reference_urls.csv": {
+      "bytes": 10240,
+      "sha256": "43f1f6fb01a76015d943ca85e5bf2b4f93266e87e0f5500c1b09a57a1bd49b28"
+    },
+    "replication/register.csv": {
+      "bytes": 8741,
+      "sha256": "80ca1c5656369e7625245b1ee4ba2a98eba21f2dbcd2b08204583d2bc7b7bd4a"
+    },
+    "replication/remedy.py": {
+      "bytes": 5028,
+      "sha256": "425be1208498d01fccb7222783d084f5d170782e56b8f0c2ece83af990499fbe"
+    },
+    "replication/replay.py": {
+      "bytes": 8944,
+      "sha256": "67de7394926409c8155420720cd80e5a5f10df3d96a65307b12c842911a6b2ae"
+    },
+    "replication/reserved.csv": {
+      "bytes": 361235,
+      "sha256": "0de95436b271083854fbed0f44f6438f12fa9765500dc372e7a2a712a95d8df0"
+    },
+    "replication/reserved.py": {
+      "bytes": 2097,
+      "sha256": "2dd965f87cf8b7b62db7d610cda6f28b5b24b53d6776e37835cb1d24e0ac9d14"
+    },
+    "replication/resets.py": {
+      "bytes": 4583,
+      "sha256": "372b57d1751d2fe493368bfde88c79fd4906ba3e081a9b9d2630dc611929a28e"
+    },
+    "replication/results.txt": {
+      "bytes": 20325,
+      "sha256": "24dd76adc0dda1a4486bf66f0121ca1361209283116957c10ca552d193a4334a"
+    },
+    "replication/sets.py": {
+      "bytes": 2379,
+      "sha256": "45bfe25a34db5deb9df7da71a356022aca6fa6613f91bfcb39491af12d2b6755"
+    },
+    "replication/source_ids.csv": {
+      "bytes": 6528,
+      "sha256": "e3fba86f7ab59e405cf30b5d32eefeae9090109aff9012f6d4bef2322fc93788"
+    },
+    "replication/sources_v2.csv": {
+      "bytes": 4863,
+      "sha256": "48706621d5af7ac953b97a1add047187643cf53453ce2db1e40dfd1b217363e1"
+    },
+    "replication/statutes.csv": {
+      "bytes": 17536,
+      "sha256": "687c22105c35e308fa6abd9f8a46a453b7c44fab906eaa2ec4dfbbdb54045964"
+    },
+    "replication/summaries.csv": {
+      "bytes": 1250,
+      "sha256": "960e336a0b82735437bf05a473c004c7caf85d51cbbabc2ec2f01373f8312198"
+    },
+    "reproduce.py": {
+      "bytes": 4275,
+      "sha256": "3d43550206fb33d2d59e1d47705acc112630054e56c2f0d3128555f35d6549d6"
+    }
+  },
+  "paper": "missing-index",
+  "title": "When an inflation index disappears",
+  "version": "v1.0.0"
+}

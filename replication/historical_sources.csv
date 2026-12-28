@@ -1,0 +1,16 @@
+id,source,date_or_coverage,locator,access,url
+archive,US Bureau of Labor Statistics,2000 to June 2019,"San Francisco table p. 1, CPI-U all items, 1982-84=100, October in the level and over-the-year panels",public PDF text,https://www.bls.gov/regions/west/data/ConsumerPriceIndex_SanFrancisco_Table.pdf
+form,San Francisco Rent Board,November 2026,"Form 577 p. 1, left column, effective March 2002 to March 2025",local SHA-256 in sources_v2.csv posted,https://media.api.sf.gov/documents/577_All_Rates_11.26.pdf
+geography,US Bureau of Labor Statistics,2018,"West Region revision p. 1, San Francisco row and note on continuity",public PDF text,https://www.bls.gov/regions/west/factsheet/2018cpirevisionwest.pdf
+board,San Francisco Rent Board,2015-12-10,"Annual Rent Increase for 3/1/16–2/28/17 Announced, opening paragraph",indexed agency text only,https://sfrb.org/article/annual-rent-increase-3116-22817%C2%A0announced
+release2013,US Bureau of Labor Statistics,2013-11-20,"October CPI release pp. 1 and 19, Table 4 San Francisco row, annual 1.6%",public PDF text,https://www.bls.gov/news.release/archives/cpi_11202013.pdf
+release2015,US Bureau of Labor Statistics,2015-11-17,"October CPI release pp. 1 and 19, Table 4 San Francisco row, annual 2.6%",public PDF text,https://www.bls.gov/news.release/archives/cpi_11172015.pdf
+release2016,US Bureau of Labor Statistics,2016-11-17,"October CPI release pp. 1 and 19, Table 4 San Francisco row, annual 3.6%",public PDF text,https://www.bls.gov/news.release/archives/cpi_11172016.pdf
+local2015,US Bureau of Labor Statistics,2015-11-17,"October local release, all items 261.019 and 2.6%",agency webpage,https://www.bls.gov/regions/west/news-release/2015/consumerpriceindex_sanfrancisco_20151117.htm
+local2018,US Bureau of Labor Statistics,2018-11-14,"October local release, all items 289.673 and 4.4%",agency webpage,https://www.bls.gov/regions/west/news-release/2018/consumerpriceindex_sanfrancisco_20181114.htm
+local2019,US Bureau of Labor Statistics,2019-11-13,"October local release, all items 298.443 and 3.0%",agency webpage,https://www.bls.gov/regions/west/news-release/2019/consumerpriceindex_sanfrancisco_20191113.htm
+local2020,US Bureau of Labor Statistics,2020-11-12,"October local release, all items 301.736 and 1.1%",agency webpage,https://www.bls.gov/regions/west/news-release/2020/consumerpriceindex_sanfrancisco_20201112.htm
+local2021,US Bureau of Labor Statistics,2021-11-10,"October local release, all items 313.265 and 3.8%",agency webpage,https://www.bls.gov/regions/west/news-release/2021/consumerpriceindex_sanfrancisco_20211110.htm
+local2022,US Bureau of Labor Statistics,2022-11-10,"October local release, all items 332.062 and 6.0%",agency webpage,https://www.bls.gov/regions/west/news-release/2022/consumerpriceindex_sanfrancisco_20221110.htm
+local2023,US Bureau of Labor Statistics,2023-11-14,"October local release, all items 341.219 and 2.8%",agency webpage,https://www.bls.gov/regions/west/news-release/2023/consumerpriceindex_sanfrancisco_20231114.htm
+local2024,US Bureau of Labor Statistics,2024-11-13,"October local release, all items 349.370 and 2.4%",agency webpage,https://www.bls.gov/regions/west/news-release/2024/consumerpriceindex_sanfrancisco_20241113.htm

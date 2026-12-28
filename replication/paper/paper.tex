@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,hyperref}
+\definecolor{ink}{RGB}{17,59,75}
+\hypersetup{pdfauthor={},pdflang={en-US},pdftitle={When an inflation index disappears},colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink}
+\newcommand{\tstyle}{\small}
+\newcommand{\notesize}{\small}
+\newcommand{\heads}[1]{\textbf{\color{ink}#1}}
+\newtheorem{proposition}{Proposition}
+\setlength{\emergencystretch}{1.8em}
+\renewcommand{\floatpagefraction}{.80}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\textfraction}{.08}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\newlength{\stripwidth}
+\setlength{\stripwidth}{.89\linewidth}
+\newcommand{\paneltitle}[1]{\par\smallskip\noindent\makebox[\stripwidth][l]{\heads{#1}}\par\nobreak}
+\newcommand{\stripname}[2]{\par\noindent\makebox[\stripwidth]{\tstyle #1\hfill\heads{#2}}\par\nobreak}
+\newcommand{\beginstrip}{\noindent\hbox to \stripwidth\bgroup\rlap{\color{black!9}\rule{\stripwidth}{8pt}}}
+\newcommand{\exposure}[2]{\rlap{\hspace{#1\stripwidth}\color{ink}\rule{#2\stripwidth}{8pt}}}
+\newcommand{\finishstrip}[1]{\rlap{\hspace{#1\stripwidth}\makebox[0pt][c]{\raisebox{8pt}{\rule{1pt}{4pt}}}}\rlap{\hspace{#1\stripwidth}\makebox[0pt][c]{\raisebox{-3pt}{\rule{1pt}{3pt}}}}\hfil\egroup\par\nobreak}
+\newcommand{\axisstart}{\noindent\hbox to \stripwidth\bgroup}
+\newcommand{\tickmark}[2]{\rlap{\hspace{#1\stripwidth}\makebox[0pt][c]{\tstyle #2}}}
+\newcommand{\axisend}{\hfil\egroup\par}
+\newcommand{\beforetable}{}
+\newcommand{\beforedata}{}
+\newcommand{\beforehistory}{}
+\setlength{\belowcaptionskip}{5pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{ink} When an inflation index disappears\par}
+\vspace{5pt}
+{\large\itshape How a temporary substitute changes later payments\par}
+\end{center}
+\input{abstract}
+\input{decision}
+\input{model}
+\input{applications}
+\input{policy}
+\input{evidence}
+\input{weights}
+\input{closing}
+\input{register}
+\begingroup\small\input{sources}\endgroup
+\end{document}
